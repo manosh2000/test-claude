@@ -1,0 +1,4 @@
+fileignoreconfig:
+- filename: SpamClassifier/smsspamcollection/SMSSpamCollection
+  checksum: 7841a70c06bc3b9f43f20ea9f535f3cbe252dc76735b2b811474a84c76bce6f8
+version: ""
