@@ -18,9 +18,9 @@ Example: `/create-pr test-branch` creates a PR from `test-branch` to `main` (def
 ## Process
 
 ### Step 1: 
-   - If the target branch is not provided or branch doesnt exists, set it to `main`. 
-   - Ensure the source branch exists and is up to date with the latest changes.
-   - If source branch does not exist, return error message and exit.
+- If the target branch is not provided or branch doesnt exists, set it to `main`. 
+- Ensure the source branch exists and is up to date with the latest changes.
+- If source branch does not exist, return error message and exit.
 
 
 ### Step 2: 
